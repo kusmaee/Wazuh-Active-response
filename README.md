@@ -1,6 +1,6 @@
 # 🛡️ Wazuh Active Response — Real-Time Malware Detection & Notification System
 
-Final thesis project — *"Development of an Active Response and Real-Time Notification System for Malware Detection at PT. Wijaya Karya Beton, Tbk."*
+Final thesis project — *"Development of an Active Response and Real-Time Notification System for Malware Detection."*
 
 Built on the [Wazuh](https://wazuh.com/) open-source SIEM/XDR platform, this project extends default detection capabilities with **automated active response actions** and **real-time alerting via Telegram**, triggered whenever malware indicators are detected on monitored endpoints (Linux & Windows).
 
