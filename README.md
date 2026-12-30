@@ -6,7 +6,7 @@ Built on the [Wazuh](https://wazuh.com/) open-source SIEM/XDR platform, this pro
 
 ## 📌 Background
 
-Developed during an IT & Network Support internship at PT. Wijaya Karya Beton, Tbk., this system addresses a gap identified while maintaining company network infrastructure and websites: the need for **faster detection-to-response time** when malware or suspicious activity is flagged, instead of relying solely on manual log review.
+This system addresses a gap identified while maintaining company network infrastructure and websites: the need for **faster detection-to-response time** when malware or suspicious activity is flagged, instead of relying solely on manual log review.
 
 ## ⚙️ How It Works
 
